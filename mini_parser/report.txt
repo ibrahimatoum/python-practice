@@ -1,0 +1,8 @@
+ALERT: possible brute force against admin
+ALERT: possible brute force against root
+admin: 4
+root: 3
+guest: 1
+203.0.113.44: 4
+198.51.100.7: 3
+192.0.2.146: 1
